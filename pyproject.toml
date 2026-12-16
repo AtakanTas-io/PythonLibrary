@@ -8,7 +8,7 @@ version = "0.3.0"
 description = "Günlük işleri otomatize eden çok amaçlı yardımcı Python kütüphanesi ve CLI aracı"
 readme = "README.md"
 authors = [
-    { name = "AtakaanShiva" }
+    { name = "Atakan Taş" }
 ]
 requires-python = ">=3.9"
 keywords = ["automation", "qr-code", "pdf", "crypto", "speedtest", "image-tools", "hasher", "ocr"]
